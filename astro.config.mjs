@@ -8,7 +8,7 @@ import solidJs from "@astrojs/solid-js";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://example.com",
+  site: "https://cesarovideo.com",
   vite: {
     plugins: [tailwindcss()],
   },

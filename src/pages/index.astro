@@ -1,25 +1,238 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
-import AnimationDots from '../components/qwik/AnimatingDots'
-import '../styles/tailwind.css';
-import {Logo} from '../components/solid/logo'
+import BaseHead from "../components/BaseHead.astro";
+import { SITE_TITLE } from "../consts";
+import "../styles/portfolio.css";
 ---
 
 <!doctype html>
 <html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body class="overflow-x-hidden antialiased">
-		<main class="relative min-h-[100vh] flex justify-center items-center overflow-hidden gap-20">
-      <div class="relative flex gap-8 md:gap-16 flex-col">
-        <div class="max-w-[350px] ml-auto mr-auto">
-          <Logo />
+  <head>
+    <BaseHead
+      title={SITE_TITLE + " | Full-stack engineer"}
+      description="I’m Cesar Hernandez, a full-stack engineer. I lead features from idea to launch, from backend architecture to the final interaction."
+      image="/portfolio.png"
+    />
+  </head>
+  <body>
+    <main id="top" tabindex="-1">
+      <article class="alloy">
+        <header>
+          <div>CH / Engineering</div>
+          <a href="#work">Work</a>
+          <a href="#bio">About</a>
+        </header>
+        <div class="hero">
+          <div>
+            <h1>
+              Cesar
+              <br /> Hernandez
+            </h1>
+            <p class="role">Full-stack engineer</p>
+          </div>
+          <button
+            type="button"
+            class="art"
+            aria-label="Pause motion"
+            title="Pause motion"
+          >
+            <canvas aria-hidden="true"></canvas>
+          </button>
         </div>
-        <h1 class="font-heading text-5xl md:text-7xl lg:text-8xl relative text-center">Coming Soon!</h1>
-      </div>
-      <div class="absolute top-[50%] left-[50%] h-[80%] w-[80%]"></div>
-		</main>
-	</body>
+        <p class="intro">
+          I lead features from idea to launch.{" "}
+          <span>I write code, make product decisions, and guide the team.</span>
+        </p>
+        <section id="practice" class="practice">
+          <h2>What I do</h2>
+          <div>
+            <div class="skills">
+              <div class="skill">
+                <h3>Product thinking</h3>
+                <p class="skillnote">
+                  I work with clients to decide what the first release needs to
+                  do.
+                </p>
+              </div>
+              <div class="skill">
+                <h3>Frontend engineering</h3>
+                <p class="skillnote">
+                  I build interfaces that explain what happened and how to fix
+                  it.
+                </p>
+              </div>
+              <div class="skill">
+                <h3>Backend architecture</h3>
+                <p class="skillnote">
+                  I design APIs, decide what to store, and connect services.
+                </p>
+              </div>
+              <div class="skill">
+                <h3>Technical leadership</h3>
+                <p class="skillnote">
+                  I divide the work, mentor engineers, review code, and lead
+                  releases.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="work" class="work">
+          <h2>Selected work</h2>
+          <div class="jobs">
+            <details>
+              <summary>
+                <span>Financial compliance</span>
+                <i aria-hidden="true"></i>
+              </summary>
+              <div class="description">
+                <h3>What it does</h3>
+                <p>
+                  A filing tool that lets teams check financial reports, correct
+                  errors, and confirm that a submission went through.
+                </p>
+                <h3>My role</h3>
+                <p>
+                  I led the review and filing workflow, set priorities, and
+                  divided the work. I put errors first and linked each one to
+                  the transaction that needed fixing. I also designed the final
+                  review so people could compare revisions before filing. Users
+                  told us filing got easier.
+                </p>
+                <h3>Technologies</h3>
+                <p class="stack">
+                  Angular · TypeScript · Node.js · Express · MySQL
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span>Participant management</span>
+                <i aria-hidden="true"></i>
+              </summary>
+              <div class="description">
+                <h3>What it does</h3>
+                <p>
+                  A registration and payout system for campaign programs. Staff
+                  can resend invitations and manage access without calling a
+                  developer.
+                </p>
+                <h3>My role</h3>
+                <p>
+                  I led registration, invitations, and account security. I
+                  defined how the API checks an invitation before someone can
+                  register and led error tracking across the app and API.
+                  Participants signed up and received payouts through the
+                  system.
+                </p>
+                <h3>Technologies</h3>
+                <p class="stack">
+                  Angular · TypeScript · Node.js · Express · MySQL
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span>Advocacy infrastructure</span>
+                <i aria-hidden="true"></i>
+              </summary>
+              <div class="description">
+                <h3>What it does</h3>
+                <p>
+                  A reusable form system for pledges and petitions. Campaign
+                  teams can change the questions and send responses to their
+                  advocacy platform.
+                </p>
+                <h3>My role</h3>
+                <p>
+                  I led the work from scope through release. I designed the
+                  custom fields, mapped answers to the platform’s API, and added
+                  server checks before submission. Teams reused the forms across
+                  campaigns.
+                </p>
+                <h3>Technologies</h3>
+                <p class="stack">WordPress · PHP · API integration</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span>Food access</span>
+                <i aria-hidden="true"></i>
+              </summary>
+              <div class="description">
+                <h3>What it does</h3>
+                <p>
+                  A searchable map that helps people find food pickup locations
+                  even after their phone loses service.
+                </p>
+                <h3>My role</h3>
+                <p>
+                  I led delivery and built the location service, map, and
+                  search. I chose which details to save on the phone and built
+                  the search to use that local data when the network dropped.
+                </p>
+                <h3>Technologies</h3>
+                <p class="stack">React · Offline storage</p>
+              </div>
+            </details>
+          </div>
+        </section>
+        <section id="tools" class="tools">
+          <h2>Tools</h2>
+          <div>
+            <ul class="tools-list" role="list">
+              <li>React</li>
+              <li>Angular</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MySQL</li>
+              <li>WordPress</li>
+              <li>PHP</li>
+              <li>Playwright</li>
+              <li>Vitest</li>
+              <li>Sentry</li>
+            </ul>
+          </div>
+        </section>
+        <section id="bio" class="bio">
+          <h2>About me</h2>
+          <div>
+            <p>
+              I’m a Lead Engineer at{" "}
+              <a href="https://studiomosaic.co/">Studio Mosaic</a>.
+            </p>
+            <h3>Off the clock</h3>
+            <p>
+              I love espionage films, especially the Bourne series. I keep
+              coming back to H.G. Wells’s <i>The Time Machine</i> and{" "}
+              <i>The Invisible Man</i> for the science behind an impossible
+              idea.
+            </p>
+          </div>
+        </section>
+        <footer>
+          <a
+            href="https://github.com/cesarh1094"
+            target="_blank"
+            rel="noopener"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/cesarovideo"
+            target="_blank"
+            rel="noopener"
+          >
+            LinkedIn
+          </a>
+          <a class="top" href="#top">
+            Back to top
+          </a>
+        </footer>
+      </article>
+    </main>
+    <script>
+      import "../scripts/portfolio";
+    </script>
+  </body>
 </html>
