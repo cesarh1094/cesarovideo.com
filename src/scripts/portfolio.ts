@@ -135,9 +135,9 @@ function shade(seconds: number) {
           0.1 * ny +
           0.29 * ribbon * (0.75 + 0.25 * swell));
       const value = Number.isFinite(light) ? max(0, light) : 0.19;
-      pix[i * 4] = 17 + value * 157;
-      pix[i * 4 + 1] = 19 + value * 173;
-      pix[i * 4 + 2] = 23 + value * 198;
+      pix[i * 4] = 17 + value * 164;
+      pix[i * 4 + 1] = 19 + value * 159;
+      pix[i * 4 + 2] = 23 + value * 252;
       pix[i * 4 + 3] = 255;
     }
   context.putImageData(img, 0, 0);
